@@ -1,0 +1,9 @@
+{
+  "division": "CLOSED",
+  "hardware_sku": "L40S_48GB",
+  "phase1_source_attestation_sha256": "f1160bed1ef651ad9c65196214090c2c314951dbae75928f9786c7ff89888f1c",
+  "recipe_commit_sha256": "a9bbe13e532d02bd71ff7e01ae1d1d871703c4c75879457958c5807802253993",
+  "schema_version": "1.0.0",
+  "submission_phase": "COMMIT_ONLY",
+  "team": "fml"
+}
