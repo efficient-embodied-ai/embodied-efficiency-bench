@@ -1,0 +1,10 @@
+{
+  "division": "CLOSED",
+  "engine_tag": null,
+  "hardware_sku": "L40S_48GB",
+  "phase1_source_attestation_sha256": "067fb56f5a9727a3eebae9d7acdcfdc50bd5182ce4936eca6c92fabf17b2301b",
+  "recipe_commit_sha256": "a25373a6e7d19b960ac778095a71b28ef0216ea55e4d1bcaf068785464ee7c93",
+  "schema_version": "1.0.0",
+  "submission_phase": "COMMIT_ONLY",
+  "team": "precision-numerics"
+}
